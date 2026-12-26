@@ -1,0 +1,9 @@
+# lock-tmp-sweep (ridge-cfg-grain) local ignores
+.env
+data/
+.idea/
+.cache/
+dist/
+.env.local
+.direnv/
+.vscode/
