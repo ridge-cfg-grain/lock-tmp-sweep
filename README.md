@@ -1,0 +1,1 @@
+Fetches a lockfile manifest from an HTTP URL, locates stale tmp entries older than 7 days, respects NO_COLOR, and prints TSV rows.
